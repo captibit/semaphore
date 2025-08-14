@@ -4,14 +4,21 @@ Install Dependecies
 Packages:
 
 ``
+
 sudo apt-get update && sudo apt-get upgrade -y
 
 sudo apt install curl screen iptables build-essential git wget lz4 jq make gcc nano automake autoconf tmux htop nvme-cli libgbm1 pkg-config libssl-dev libleveldb-dev tar clang bsdmainutils ncdu unzip libleveldb-dev ca-certificates  -y
+
 ``
 
 Install NVM
+``
+
 curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash
 source .bashrc
+
+``
+
 Install Node.js 18
 nvm install 18 
 nvm use 18
